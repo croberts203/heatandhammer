@@ -1,5 +1,10 @@
 # Heat and Hammer
 
-Beginner forging website for heatandhammer.com. Static site on GitHub Pages: everything is in index.html.
+Forging website for heatandhammer.com, hosted on GitHub Pages.
 
-Before launch: remove the noindex tag, add the CNAME file, and have a smith review the project steps.
+- index.html: home page
+- data.js: projects, diagrams, metals and Amazon search links (tag cdrstudios-20)
+- site.css: shared styles
+- projects/ and sitemap.xml: written by `node build.js`. Run it after every change to data.js, and never edit those pages by hand.
+
+Before launch: have a smith review the project steps, then remove the noindex tag from index.html and run the build again.
