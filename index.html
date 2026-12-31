@@ -14,10 +14,10 @@
 .go{display:inline-block;background:var(--hot);color:var(--coal);font-weight:600;padding:13px 22px;text-decoration:none;border-radius:4px;margin-top:8px}
 @media(max-width:680px){.hero .in{grid-template-columns:minmax(0,1fr);gap:0}.hero .txt{padding-bottom:20px}}
 </style>
-<nav aria-label="Main"><div class="in"><a href="#top">Heat and Hammer</a><a href="#make">What can I make?</a><a href="#safety">Safety</a><a href="#metals">Forges and kilns</a><a href="#steels">Steels</a><a href="#heat">Heat treating</a><a href="#calc">Calculators</a><a href="#fix">Troubleshooting</a><a href="#gear">Equipment</a></div></nav>
+<nav aria-label="Main"><div class="in"><a href="#top">Heat and Hammer</a><a href="#make">What can I make?</a><a href="#learn">Techniques</a><a href="#safety">Safety</a><a href="#metals">Forges and kilns</a><a href="#steels">Steels</a><a href="#heat">Heat treating</a><a href="#calc">Calculators</a><a href="#fix">Troubleshooting</a><a href="#gear">Equipment</a></div></nav>
 <header class="band hero" id="top"><div class="in"><div class="txt">
 <h1>Learn forging by making something</h1>
-<p>Twenty-three projects in steel, copper, pewter and aluminum, from a first S-hook to a hardened knife. Each one tells you the metal, the tools, the steps with diagrams, and what usually goes wrong.</p>
+<p>Ten lessons and 23 projects in steel, copper, pewter and aluminum, from a first S-hook to a hardened knife. Each one tells you the metal, the tools, the steps with diagrams, and what usually goes wrong.</p>
 <a class="go" href="#make">See what I can make</a></div>
 <svg viewBox="0 0 640 420" role="img" aria-label="A glowing tapered bar on an anvil with a hammer above it">
 <defs><linearGradient id="b"><stop offset="0" stop-color="#fff3b0"/><stop offset=".3" stop-color="#ffd84d"/><stop offset=".52" stop-color="#ff8a2b"/><stop offset=".72" stop-color="#8e2411"/><stop offset="1" stop-color="#3a3233"/></linearGradient>
@@ -43,6 +43,10 @@
 <p>Check off your tools. Projects you can do now move to the top, and the rest show what's missing. A few common tools are checked to start.</p>
 <div class="tools" id="tools"></div><div class="act"><button id="all" type="button">Check all</button><button id="none" type="button">Clear</button></div>
 <div class="tools" id="cat" role="group" aria-label="Show"></div><p id="sum" aria-live="polite"></p><div class="proj" id="proj"></div></div></section>
+
+<style>.te{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(200px,100%),1fr));gap:22px;margin:22px 0 40px}.te a{color:inherit;text-decoration:none;font-weight:600;font-size:18px}.te a:hover{text-decoration:underline}.te svg{display:block;width:100%;background:var(--bg);border-radius:4px;margin-bottom:8px}.gu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:22px}.gu a{background:var(--fire);color:#fff;text-decoration:none;padding:24px;border-radius:4px}.gu h3{font-size:30px}.gu p{margin-bottom:0}@media(max-width:560px){.te{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}</style>
+<section class="band panel" id="learn"><div class="in"><h2>Learn the 10 basic moves</h2><p>Every project is a few of these put together. Each lesson has diagrams, a practice exercise and the mistake most people make.</p><div class="te" id="te"></div>
+<div class="gu"><a href="guides/bladesmithing.html"><h3>Bladesmithing guide</h3><p>Choose a knife, forge it in the right order, harden it, test it and sharpen it.</p></a><a href="guides/damascus.html"><h3>Damascus steel guide</h3><p>Stacking, forge welding, layer counts, four patterns and safe etching.</p></a></div></div></section>
 
 <style>.warn{background:var(--coal);color:#fff}.warn a{color:var(--hot)}.warn ul{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:22px 36px}.warn b{display:block;font:700 23px/1.15 "Barlow Condensed",sans-serif;color:var(--hot);margin-bottom:4px}.warn .small{color:#cfc6c3}</style>
 <section class="band warn" id="safety"><div class="in"><h2>Read this before you light a forge</h2><ul>
@@ -103,7 +107,7 @@
 <div><h3>Add for knives and tools</h3><ul><li><b data-q="quench oil heat treating medium fast">Quench tank and oil</b>Metal, lidded, and matched to your steel. Commercial quench oil is more predictable than kitchen or motor oil.</li><li><b data-q="toaster oven temperature control 500 degree">Tempering oven</b>A secondhand toaster oven plus a separate thermometer.</li><li><b data-q="2x72 belt grinder knife making">Belt grinder</b>Saves hours of filing. Wear a respirator.</li><li><b data-q="knife heat treat kiln digital controller 2000 degree">Heat-treat kiln</b>The biggest upgrade for consistent blades. Not needed on day one.</li></ul></div></div>
 <h3>Where to look</h3><p><a href="https://www.vevor.com/s/tools-for-blacksmithing" target="_blank" rel="noopener">VEVOR</a> for budget forges and anvils. <a href="https://www.blacksmithsdepot.com/products.html?cat=26" target="_blank" rel="noopener">Blacksmiths Depot</a> for anvils, tongs and hand tools. <a href="https://knifemaking.com" target="_blank" rel="noopener">Jantz Supply</a>, <a href="https://popsknife.supplies" target="_blank" rel="noopener">Pops Knife Supply</a> and <a href="https://www.alphaknifesupply.com" target="_blank" rel="noopener">Alpha Knife Supply</a> for blade steel and knife supplies.</p><p class="small">As an Amazon Associate I earn from qualifying purchases. The linked names in the lists above open Amazon searches. The five stores in this paragraph pay us nothing.</p></div></section>
 
-<footer class="band"><div class="in"><div><h2>Coming next</h2><p>Technique lessons, a deeper bladesmithing guide, Damascus and forge welding, and how industrial forging works.</p></div><div><h3>Use good judgment</h3><p>Forging can cause serious burns, fires and poisoning. This is general education and can't replace hands-on teaching. A local blacksmithing group is the quickest way to learn safely.</p><p><a href="#top">Back to top</a></p></div></div></footer>
+<footer class="band"><div class="in"><div><h2>Coming next</h2><p>More copper and casting projects, printable shop cards, and how industrial forging works.</p></div><div><h3>Use good judgment</h3><p>Forging can cause serious burns, fires and poisoning. This is general education and can't replace hands-on teaching. A local blacksmithing group is the quickest way to learn safely.</p><p><a href="#top">Back to top</a></p></div></div></footer>
 
 <script src="data.js"></script>
 <script>{
@@ -125,6 +129,7 @@ $('tools').addEventListener('change',e=>{own[e.target.checked?'add':'delete'](e.
 $('cat').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=mem.cat=b.textContent;save();draw();[...$('cat').children][CS.indexOf(cat)].focus()});
 $('all').onclick=()=>{Object.keys(T).forEach(k=>own.add(k));keep()};$('none').onclick=()=>{own.clear();keep()};draw();
 
+$('te').innerHTML=TE.map(x=>`<a href="techniques/${x.id}.html">${fig(x.g[{"drawing-out":1,upsetting:2}[x.id]||0])}${x.n}</a>`).join('');
 $('mt').innerHTML=M.map(m=>`<article><h3>${m[0]}</h3><p class="rec">${m[4]}</p><div class="tb" role="img" aria-label="Works at ${m[7]?m[7].join(' to ')+'°F':'casting heat only'}, melts near ${m[8]}°F">${m[7]?`<i style="left:${m[7][0]/30}%;width:${(m[7][1]-m[7][0])/30}%"></i>`:''}<u style="left:${m[8]/30}%"></u></div><dl><dt>Make</dt><dd>${m[1]}</dd><dt>Heat</dt><dd>${m[2]}</dd><dt>Melts</dt><dd>${m[3]}</dd></dl><p>${m[5]}</p>${m[6].length?`<p class="links">${m[6].map(gearLink).join('')}</p>`:''}</article>`).join('');
 const HL=[[TQ.forge,'Propane forges'],['coal forge blower blacksmith','Coal forges'],[XQ.kiln[1],'Heat-treat kilns'],[TQ.melt,'Melting furnaces'],[TQ.torch,'Torch kits'],[TQ.oven,'Toaster ovens']];HL.forEach((h,i)=>$('b'+(i+1)).innerHTML=buy(h[0],h[1]+' on Amazon'));
 document.querySelectorAll('[data-q]').forEach(e=>e.innerHTML=buy(e.dataset.q,e.textContent));
